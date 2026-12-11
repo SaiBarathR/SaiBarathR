@@ -1,77 +1,58 @@
-<h4 align="left">Hi 👋!, I am Sai, Software Engineer - RND, skilled in transforming outdated product stacks into modern web-based wonders. I wield my coding wand to create innovative solutions and enhance user experiences.</h4>
+### Hi, I'm Sai 👋
 
-###
+I'm a software engineer at [Ozonetel](https://ozonetel.com/) in Hyderabad. For over four years I've built the web side of a cloud contact-centre platform: the admin console, the agent softphone with WebRTC calling, and the CRM integrations that run inside Salesforce, Microsoft Dynamics 365, Freshworks, Zendesk, Zoho and HubSpot.
 
-<div align="center">
-<!--   <img src="https://github-readme-stats.vercel.app/api?username=saibarathr&hide_title=false&hide_rank=true&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=true" height="150" alt="stats graph"  /> -->
- <!--  <img src="https://streak-stats.demolab.com?user=saibarathr&locale=en&mode=weekly&theme=dracula&hide_border=true&border_radius=5" height="150" alt="streak graph"  />  -->
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=saibarathr&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=true" height="150" alt="languages graph"  />
-</div>
+Outside work I build, ship and self-host my own apps.
 
-###
+#### What I've built
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="30" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="30" alt="spring logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="30" alt="mongodb logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="30" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="30" alt="postgresql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="30" alt="nextjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/materialui/materialui-original.svg" height="30" alt="materialui logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original-wordmark.svg" height="30" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/webpack/webpack-original.svg" height="30" alt="webpack logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="30" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" height="30" alt="express logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="30" alt="cplusplus logo"  />
-</div>
+| Project | What it is | Built with |
+|---|---|---|
+| [Helprr](https://github.com/SaiBarathR/helprr) | A self-hosted PWA for running a media server from your phone: the *arr stack, qBittorrent, Jellyfin and Prowlarr, with push notifications | Next.js, TypeScript, PostgreSQL, Docker |
+| [Redis Console](https://github.com/SaiBarathR/redis-console) | A browser console for Redis where credentials stay on the server and every command runs as a per-role ACL user | TypeScript, React, Fastify, Redis |
+| [Port Watch](https://github.com/SaiBarathR/port-watch) | A desktop app that shows which ports are listening on your machine and the processes behind them | Tauri, Rust, React |
+| [Wizzzee](https://github.com/SaiBarathR/wizzzee) · [Glint](https://github.com/SaiBarathR/glint) · [Mirage](https://github.com/SaiBarathR/mirage) · [Drag Timer](https://github.com/SaiBarathR/drag-timer) | Native macOS apps: a disk space analyser, an action bar for selected text, virtual displays and a menu-bar timer | Swift, SwiftUI, AppKit |
+| [Manga Harbor](https://github.com/SaiBarathR/manga-harbor-v2) | Browse, read and download manga from MangaDex as CBZ files | Next.js, TypeScript |
+| [react-audio-wave-modern](https://www.npmjs.com/package/react-audio-wave-modern) | A React waveform component, published on npm | React, TypeScript |
+| [Streamyfin](https://github.com/streamyfin/streamyfin/pulls?q=is%3Apr+author%3ASaiBarathR+is%3Amerged) | Merged fixes to this React Native Jellyfin client: playback with the screen off, player gesture settings and offline watch-progress sync | React Native, TypeScript, Kotlin, Swift |
 
-###
+I also run a homelab on my own Linux server. [saibarath.space](https://saibarath.space) covers what runs on it and how I keep it safe.
 
-<div align="left">
-  <a href="https://www.linkedin.com/in/saibarath-r/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
-  </a>
-  <a href="https://twitter.com/saibarathr" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Twitter&logo=twitter&label=&color=1DA1F2&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="twitter logo"  />
-  </a>  
-  <a href="https://discord.com/users/979412842610569247" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="discord logo"  />
-  </a>
-  <a href="https://api.whatsapp.com/send/?phone=919843621231&text&type=phone_number&app_absent=0" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Whatsapp&logo=whatsapp&label=&color=25D366&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="whatsapp logo"  />
-  </a>
-  <a href="mailto:saibarathr@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo"  />
-  </a>
-</div>
+#### What I work with
 
-###
+**Web:**
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![WebRTC](https://img.shields.io/badge/WebRTC-333333?style=flat-square&logo=webrtc&logoColor=white)
+
+**Apps:**
+![React Native](https://img.shields.io/badge/React%20Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
+![Tauri](https://img.shields.io/badge/Tauri-24C8D8?style=flat-square&logo=tauri&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+
+**Backend and infra:**
+![Fastify](https://img.shields.io/badge/Fastify-000000?style=flat-square&logo=fastify&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-FF4438?style=flat-square&logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+
+#### Find me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/saibarathr/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=for-the-badge)](https://saibarathr.me/)
+[![Homelab](https://img.shields.io/badge/Homelab-1F2937?style=for-the-badge)](https://saibarath.space)
+[![npm](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white)](https://www.npmjs.com/~saibarath)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/saibarathr)
+[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/979412842610569247)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:saibarathr@gmail.com)
 
 <br clear="both">
 
-<img src="https://raw.githubusercontent.com/saibarathr/saibarathr/output/snake.svg" alt="Snake animation" />
-
-###
+<img src="https://raw.githubusercontent.com/saibarathr/saibarathr/output/snake.svg" alt="Snake animation of my contribution graph" />
