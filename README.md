@@ -49,7 +49,6 @@ I also run a homelab on my own Linux server. [saibarath.space](https://saibarath
 [![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=for-the-badge)](https://saibarathr.me/)
 [![Homelab](https://img.shields.io/badge/Homelab-1F2937?style=for-the-badge)](https://saibarath.space)
 [![npm](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white)](https://www.npmjs.com/~saibarath)
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/saibarathr)
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/979412842610569247)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:saibarathr@gmail.com)
 
