@@ -9,9 +9,9 @@ Outside work I build, ship and self-host my own apps.
 | Project | What it is | Built with |
 |---|---|---|
 | [Helprr](https://github.com/SaiBarathR/helprr) | A self-hosted PWA for running a media server from your phone: the *arr stack, qBittorrent, Jellyfin and Prowlarr, with push notifications | Next.js, TypeScript, PostgreSQL, Docker |
-| [Redis Console](https://github.com/SaiBarathR/redis-console) | A browser console for Redis where credentials stay on the server and every command runs as a per-role ACL user | TypeScript, React, Fastify, Redis |
-| [Port Watch](https://github.com/SaiBarathR/port-watch) | A desktop app that shows which ports are listening on your machine and the processes behind them | Tauri, Rust, React |
-| [Wizzzee](https://github.com/SaiBarathR/wizzzee) · [Glint](https://github.com/SaiBarathR/glint) · [Mirage](https://github.com/SaiBarathR/mirage) · [Drag Timer](https://github.com/SaiBarathR/drag-timer) | Native macOS apps: a disk space analyser, an action bar for selected text, virtual displays and a menu-bar timer | Swift, SwiftUI, AppKit |
+| [Redis Console](https://saibarathr.me/live#redis-console) | A browser console for Redis where credentials stay on the server and every command runs as a per-role ACL user | TypeScript, React, Fastify, Redis |
+| [Port Watch](https://www.nilavulabs.com/apps/port-watch/) | A desktop app that shows which ports are listening on your machine and the processes behind them | Tauri, Rust, React |
+| [Wizzzee](https://www.nilavulabs.com/apps/wizzzee/) · [Glint](https://www.nilavulabs.com/apps/glint/) · [Mirage](https://www.nilavulabs.com/apps/mirage/) · [Drag Timer](https://www.nilavulabs.com/apps/drag-timer/) | Native macOS apps: a disk space analyser, an action bar for selected text, virtual displays and a menu-bar timer | Swift, SwiftUI, AppKit |
 | [Manga Harbor](https://github.com/SaiBarathR/manga-harbor-v2) | Browse, read and download manga from MangaDex as CBZ files | Next.js, TypeScript |
 | [react-audio-wave-modern](https://www.npmjs.com/package/react-audio-wave-modern) | A React waveform component, published on npm | React, TypeScript |
 | [Streamyfin](https://github.com/streamyfin/streamyfin/pulls?q=is%3Apr+author%3ASaiBarathR+is%3Amerged) | Merged fixes to this React Native Jellyfin client: playback with the screen off, player gesture settings and offline watch-progress sync | React Native, TypeScript, Kotlin, Swift |
@@ -49,7 +49,6 @@ I also run a homelab on my own Linux server. [saibarath.space](https://saibarath
 [![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=for-the-badge)](https://saibarathr.me/)
 [![Homelab](https://img.shields.io/badge/Homelab-1F2937?style=for-the-badge)](https://saibarath.space)
 [![npm](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white)](https://www.npmjs.com/~saibarath)
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/979412842610569247)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:saibarathr@gmail.com)
 
 <br clear="both">
