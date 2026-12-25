@@ -8,11 +8,14 @@ Outside work I build, ship and self-host my own apps.
 
 | Project | What it is | Built with |
 |---|---|---|
-| [Helprr](https://github.com/SaiBarathR/helprr) | A self-hosted PWA for running a media server from your phone: the *arr stack, qBittorrent, Jellyfin and Prowlarr, with push notifications | Next.js, TypeScript, PostgreSQL, Docker |
-| [Redis Console](https://saibarathr.me/live#redis-console) | A browser console for Redis where credentials stay on the server and every command runs as a per-role ACL user | TypeScript, React, Fastify, Redis |
-| [Port Watch](https://www.nilavulabs.com/apps/port-watch/) | A desktop app that shows which ports are listening on your machine and the processes behind them | Tauri, Rust, React |
-| [Wizzzee](https://www.nilavulabs.com/apps/wizzzee/) · [Glint](https://www.nilavulabs.com/apps/glint/) · [Mirage](https://www.nilavulabs.com/apps/mirage/) · [Drag Timer](https://www.nilavulabs.com/apps/drag-timer/) | Native macOS apps: a disk space analyser, an action bar for selected text, virtual displays and a menu-bar timer | Swift, SwiftUI, AppKit |
-| [Manga Harbor](https://github.com/SaiBarathR/manga-harbor-v2) | Browse, read and download manga from MangaDex as CBZ files | Next.js, TypeScript |
+| [Prime](https://saibarathr.me/apps/prime/) | A modular AI health coach I host myself. Code computes every number, the model only chooses among safe options, and an MCP server gives any agent 37 tools | TypeScript, React, Bun, SQLite |
+| [Prime Sync](https://saibarathr.me/apps/prime-sync/) | The iPhone app for it: syncs Apple Health in the background and reads a Bluetooth bathroom scale | Swift, SwiftUI, HealthKit |
+| [Afterglow](https://saibarathr.me/apps/afterglow/) | A media player for Apple TV, in development: films, shows, live TV, music and audiobooks. Works with Jellyfin today; Plex and network folders are planned | Swift, SwiftUI, tvOS |
+| [Sweet Spot](https://saibarathr.me/apps/sweet-spot/) | Watches cinema seat availability and alerts me when good seats open | Python, SQLite |
+| [Taara](https://saibarathr.me/apps/taara/) | A Vedic astrology web app, in development: charts computed in code, with a 3D fair of small games | TypeScript, Node.js, three.js |
+| [Redis Console](https://saibarathr.me/apps/redis-console/) | A browser console for Redis where credentials stay on the server and every command runs as a per-role ACL user | TypeScript, React, Fastify, Redis |
+| [Port Watch](https://saibarathr.me/apps/port-watch/) | A desktop app that shows which ports are listening on your machine and the processes behind them | Tauri, Rust, React |
+| [Wizzzee](https://saibarathr.me/apps/wizzzee/) · [Glint](https://saibarathr.me/apps/glint/) · [Mirage](https://saibarathr.me/apps/mirage/) · [Drag Timer](https://saibarathr.me/apps/drag-timer/) | Native macOS apps: a disk space analyser, an action bar for selected text, virtual displays and a menu-bar timer | Swift, SwiftUI, AppKit |
 | [react-audio-wave-modern](https://www.npmjs.com/package/react-audio-wave-modern) | A React waveform component, published on npm | React, TypeScript |
 | [Streamyfin](https://github.com/streamyfin/streamyfin/pulls?q=is%3Apr+author%3ASaiBarathR+is%3Amerged) | Merged fixes to this React Native Jellyfin client: playback with the screen off, player gesture settings and offline watch-progress sync | React Native, TypeScript, Kotlin, Swift |
 
